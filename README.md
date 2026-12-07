@@ -191,6 +191,7 @@ Here are a few ideas to set up your SaaS sales strategy:
 - [How to create a high-converting Sales Deck](https://www.mrrunlocked.com/p/high-converting-sales-deck)
 - [How to sell to developers (tldr: you don’t, sell to their boss)](https://www.markepear.dev/blog/selling-to-developers)
 - [The enterprise sales playbook - Lenny's Podcast](https://youtu.be/37fKFWdrMyA)
+- [Reachloom](https://reachloom.app) - an outreach tool for small businesses seeking product mentions and backlinks.
 
 <br/><br/><br/>
 
