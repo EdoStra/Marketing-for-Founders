@@ -53,7 +53,7 @@ Launch platforms, software directories, and communities are an easy way to get t
 - [ProductHunt](https://www.producthunt.com/)
 - [SideProjectors](https://www.sideprojectors.com/)
 - [LaunchIgniter](https://launchigniter.com/)
-- [PeerPush](https://peerpush.net/)
+- [PeerPush](https://peerpush.com/)
 
 **Software directories:**
 - [Toolfolio](https://toolfolio.io/)
