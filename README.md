@@ -35,6 +35,7 @@ This is why you’ll find here a practical collection of startup resources, tips
 - [💡 Idea Validation](#-idea-validation)
 - [⚗ User Research](#-user-research)
 - [🧨 Other resources](#-other-resources)
+* [traxy](https://traxy.ai). AI GTM engine and remote MCP server for B2B founders to find people matching their ideal customer profile, monitor buying signals, and draft LinkedIn and email outbound campaigns with user approval.
 
 _**PS. Leave me a star ⭐ if you find this useful!**_
 <br/><br/><br/>
