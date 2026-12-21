@@ -314,6 +314,7 @@ However, online advice on influencer marketing is often bad and outdated, so let
 - [How Clerk Partners with YouTube’s Dev Community](https://playbooks.hypergrowthpartners.com/p/how-clerk-partners-with-youtubes)
 - [5 Pillars of Successful Influencer Marketing Campaigns](https://knowledge.gtmstrategist.com/p/5-pillars-of-successful-influencer-marketing-campaigns)
 - [The B2B Influencer Marketing Playbook used by Lovable, Gamma & n8n](https://www.youtube.com/watch?v=f3wJ2LPlu3o)
+- [B2B sponsorship prices for newsletters, podcasts and YouTube](https://b2binfluencer.marketing/research/sponsorship-prices/).
 
 <br/><br/><br/>
 
