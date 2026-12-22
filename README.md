@@ -138,6 +138,7 @@ Use these guides to plan your launch strategy:
 Managing multiple accounts across all social media platforms can be pretty intense (there’s a reason why it’s a full-time job); however, there are a couple of strategies worth trying: building in public and social listening.
 
 **Building in Public** - it’s the easiest social media marketing tactic. In a nutshell, it’s about using your personal profile to share expertise, product updates, and behind-the-scenes content:
+- [PostEverywhere](https://posteverywhere.ai) - Multi-platform social media scheduler to plan and cross-post across LinkedIn, X, Instagram, TikTok, YouTube, Threads, Pinterest, and Facebook from one calendar.
 - [How to Build in Public as a Founder](https://www.failory.com/blog/building-in-public)
 - [The Ultimate Founder-Led LinkedIn Guide](https://www.mrrunlocked.com/p/founder-led-linkedin-guide)
 - [LinkedIn CEO/Founder playbook](https://www.markepear.dev/blog/linkedin-ceo-founder-playbook)
