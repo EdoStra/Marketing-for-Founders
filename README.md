@@ -86,6 +86,7 @@ Launch platforms, software directories, and communities are an easy way to get t
 - [ProductCanyon](https://productcanyon.com/)
 - [Dealmirror](https://dealmirror.com/)
 - [Dealify](https://dealify.com/)
+- [IndieMarkdowns](https://indiemarkdowns.com/)
 
 **Subreddits (always check the rules before posting anything):**
 - [Sideproject](https://www.reddit.com/r/SideProject/)
