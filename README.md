@@ -47,6 +47,7 @@ Launch platforms, software directories, and communities are an easy way to get t
 - [Fazier](https://fazier.com/)
 - [Uneed](https://www.uneed.best/)
 - [Microlaunch](https://microlaunch.net/)
+- [RankInPublic](https://rankinpublic.xyz/) (DR 55, free instant listing + keyless Agent API at `/api/agent/submit` & `/llms.txt`)
 - [Peerlist](https://peerlist.io/)
 - [Indie Hackers](https://www.indiehackers.com/products)
 - [Hacker News](https://news.ycombinator.com/show)
