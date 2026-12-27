@@ -361,6 +361,7 @@ Here are a few resources to turn your website into a sales and marketing asset:
 - [How to create an effective pricing page](https://newsletter.mkt1.co/p/pricing-page-examples)
 - [The perfect Product Pages for SaaS founders](https://www.mrrunlocked.com/p/product-pages-for-saas)
 - [The Ultimate Guide to the perfect SaaS pricing page (incl. real examples)](https://www.mrrunlocked.com/p/saas-pricing-page)
+- [First5Seconds](https://first5sec.com/) - Shows what is unclear about what you sell, who it is for and what to click. The free preview gives a clarity score.
 
 <br/><br/><br/>
 
