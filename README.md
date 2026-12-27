@@ -304,6 +304,7 @@ Here are a few guides to help you avoid burning through your budget before getti
 - [How to run effective Reddit ads: Meme-Style, Incentive-First Copy, and "Is This an Ad?" Text Posts](https://www.linkedin.com/posts/aayildirim_if-youre-running-reddit-ads-you-know-its-activity-7364309579888771073-tvTR)
 
 <br/><br/><br/>
+- [AI UGC vs Human Creators: Hybrid Paid-Social Budget Playbook](https://neougc.com/blog/ai-ugc-vs-creator-ugc) (plus free no-login [UGC Ad Cost Calculator](https://neougc.com/tools/ad-cost-calculator))
 
 ## 👩‍🏫 Influencer Marketing
 Going where the audience is is the first rule of marketing. That’s why partnering with content creators and influencers can help you grow your startup and connect directly with customers.
