@@ -191,6 +191,7 @@ Here are a few ideas to set up your SaaS sales strategy:
 - [How to create a high-converting Sales Deck](https://www.mrrunlocked.com/p/high-converting-sales-deck)
 - [How to sell to developers (tldr: you don’t, sell to their boss)](https://www.markepear.dev/blog/selling-to-developers)
 - [The enterprise sales playbook - Lenny's Podcast](https://youtu.be/37fKFWdrMyA)
+- [n8n AI Growth Workflows (Lite)](https://github.com/Owen7563stu/n8n-ai-growth-workflows-lite) - Free MIT-licensed n8n 1.x starter workflows for Hacker News buying-intent radar, public pricing monitoring, and B2B domain ICP qualification with zero hardcoded keys.
 
 <br/><br/><br/>
 
